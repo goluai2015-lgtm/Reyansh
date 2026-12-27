@@ -1,0 +1,6 @@
+{
+  "name": "Reyna AI",
+  "description": "Your intelligent AI companion for general questions, maths, science, coding, and creative writing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
